@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug TikPulse Backend (tikpulse-container)",
+      "cargo": {
+        "args": [
+          "build",
+          "--bin=tikpulse-container",
+          "--package=tikpulse-container"
+        ],
+        "filter": {
+          "name": "tikpulse-container",
+          "kind": "bin"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "RUST_LOG": "info,tikpulse=debug"
+      }
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug Domain Unit Tests (tikpulse-domain)",
+      "cargo": {
+        "args": [
+          "test",
+          "--no-run",
+          "--lib",
+          "--package=tikpulse-domain"
+        ],
+        "filter": {
+          "name": "tikpulse-domain",
+          "kind": "lib"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Debug Vue 3 Frontend (tikpulse-web)",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/tikpulse-web/src",
+      "preLaunchTask": "tikpulse-web: dev"
+    }
+  ]
+}

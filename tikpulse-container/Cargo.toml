@@ -1,0 +1,16 @@
+[package]
+name = "tikpulse-container"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tikpulse-application = { path = "../tikpulse-application" }
+migration = { path = "../migration" }
+
+dotenvy = { workspace = true }
+tokio = { workspace = true }
+axum = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+utoipa = { workspace = true }
+utoipa-swagger-ui = { workspace = true }

@@ -1,0 +1,19 @@
+[package]
+name = "tikpulse-integration"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tikpulse-domain = { path = "../tikpulse-domain" }
+
+uuid = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+csv = { workspace = true }
+reqwest = { workspace = true }
+hmac = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }

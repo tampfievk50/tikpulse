@@ -1,0 +1,5 @@
+/target
+.env
+tikpulse-web/node_modules
+tikpulse-web/dist
+.DS_Store

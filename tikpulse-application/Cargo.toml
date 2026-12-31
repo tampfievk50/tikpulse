@@ -1,0 +1,21 @@
+[package]
+name = "tikpulse-application"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tikpulse-domain = { path = "../tikpulse-domain" }
+tikpulse-dataaccess = { path = "../tikpulse-dataaccess" }
+tikpulse-integration = { path = "../tikpulse-integration" }
+
+serde = { workspace = true }
+serde_json = { workspace = true }
+axum = { workspace = true }
+tokio = { workspace = true }
+tower-http = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+sea-orm = { workspace = true }
+jsonwebtoken = { workspace = true }
+utoipa = { workspace = true }

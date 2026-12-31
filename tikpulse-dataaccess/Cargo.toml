@@ -1,0 +1,14 @@
+[package]
+name = "tikpulse-dataaccess"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tikpulse-domain = { path = "../tikpulse-domain" }
+
+uuid = { workspace = true }
+chrono = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+async-trait = { workspace = true }
+sea-orm = { workspace = true }

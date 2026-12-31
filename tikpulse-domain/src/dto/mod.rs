@@ -1,0 +1,13 @@
+pub mod AlertRule;
+pub mod Claims;
+pub mod ConnectorJob;
+pub mod ContentScript;
+pub mod ImportRecord;
+pub mod KanbanItem;
+pub mod Product;
+pub mod ProductDetail;
+pub mod ProductFilter;
+pub mod ProductScore;
+pub mod ProductSnapshot;
+pub mod ProductSummary;
+pub mod Shop;
